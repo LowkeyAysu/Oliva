@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #30392b;
+  background: #f7f5ec;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  color-scheme: light;
+
+  --olive: #586b43;
+  --olive-dark: #303d2b;
+  --pistachio: #cbd6b4;
+  --cream: #f7f5ec;
+  --card: #fffef9;
+  --muted: #656b5b;
+  --line: #e3e3d6;
+  --shadow: 0 8px 28px rgba(48, 61, 43, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--cream);
+  color: #30392b;
+  font-family: 'DM Sans', sans-serif;
+}
+
+#root {
+  width: 100%;
+  max-width: 1600px;
+  min-height: 100vh;
+  margin: 0 auto;
+  text-align: left;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+input,
+textarea,
+select {
+  color: #30392b;
+}
+
+::selection {
+  background: #cbd6b4;
+  color: #303d2b;
+}
+
+:focus-visible {
+  outline: 2px solid #586b43;
+  outline-offset: 3px;
+}
+
+img {
+  max-width: 100%;
+}
+
+@media (max-width: 700px) {
+  body {
+    font-size: 14px;
+  }
+}
